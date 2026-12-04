@@ -1,0 +1,41 @@
+{
+  "certificate_id": "C14_kelley_meka_almost_periodicity_energy",
+  "rows": [
+    {
+      "interval_excess_over_ap3": "28/27",
+      "k": 3,
+      "norm_energy_ap3": "35/9",
+      "norm_energy_interval": "133/27",
+      "p": 7
+    },
+    {
+      "interval_excess_over_ap3": "11/8",
+      "k": 4,
+      "norm_energy_ap3": "99/16",
+      "norm_energy_interval": "121/16",
+      "p": 11
+    },
+    {
+      "interval_excess_over_ap3": "13/8",
+      "k": 4,
+      "norm_energy_ap3": "117/16",
+      "norm_energy_interval": "143/16",
+      "p": 13
+    },
+    {
+      "interval_excess_over_ap3": "544/125",
+      "k": 5,
+      "norm_energy_ap3": "901/125",
+      "norm_energy_interval": "289/25",
+      "p": 17
+    },
+    {
+      "interval_excess_over_ap3": "133/27",
+      "k": 6,
+      "norm_energy_ap3": "95/12",
+      "norm_energy_interval": "1387/108",
+      "p": 19
+    }
+  ],
+  "verified": true
+}

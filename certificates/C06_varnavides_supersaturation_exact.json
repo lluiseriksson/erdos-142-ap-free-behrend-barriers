@@ -1,0 +1,63 @@
+{
+  "all_min_at_least_1": true,
+  "certificate_id": "C06_varnavides_supersaturation_exact",
+  "rows": [
+    {
+      "N": 5,
+      "min_3aps_at_r3_plus_1": 4,
+      "r3": 4,
+      "size_tested": 5,
+      "subsets_exhausted": 1
+    },
+    {
+      "N": 6,
+      "min_3aps_at_r3_plus_1": 2,
+      "r3": 4,
+      "size_tested": 5,
+      "subsets_exhausted": 6
+    },
+    {
+      "N": 7,
+      "min_3aps_at_r3_plus_1": 1,
+      "r3": 4,
+      "size_tested": 5,
+      "subsets_exhausted": 21
+    },
+    {
+      "N": 8,
+      "min_3aps_at_r3_plus_1": 1,
+      "r3": 4,
+      "size_tested": 5,
+      "subsets_exhausted": 56
+    },
+    {
+      "N": 9,
+      "min_3aps_at_r3_plus_1": 2,
+      "r3": 5,
+      "size_tested": 6,
+      "subsets_exhausted": 84
+    },
+    {
+      "N": 10,
+      "min_3aps_at_r3_plus_1": 1,
+      "r3": 5,
+      "size_tested": 6,
+      "subsets_exhausted": 210
+    },
+    {
+      "N": 11,
+      "min_3aps_at_r3_plus_1": 2,
+      "r3": 6,
+      "size_tested": 7,
+      "subsets_exhausted": 330
+    },
+    {
+      "N": 12,
+      "min_3aps_at_r3_plus_1": 1,
+      "r3": 6,
+      "size_tested": 7,
+      "subsets_exhausted": 792
+    }
+  ],
+  "verified": true
+}

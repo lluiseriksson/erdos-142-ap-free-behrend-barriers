@@ -1,0 +1,28 @@
+{
+  "certificate_id": "C12_erdos_turan_subadditivity",
+  "pairs_checked": 100,
+  "r3_1_to_20_values": [
+    1,
+    2,
+    2,
+    3,
+    4,
+    4,
+    4,
+    4,
+    5,
+    5,
+    6,
+    6,
+    7,
+    8,
+    8,
+    8,
+    8,
+    8,
+    8,
+    9
+  ],
+  "subadditive_everywhere": true,
+  "verified": true
+}

@@ -1,0 +1,37 @@
+{
+  "all_zero_overlap": true,
+  "certificate_id": "C13_difference_set_missing_residues",
+  "rows": [
+    {
+      "2A_cap_distinct_sum_overlap": 0,
+      "nonzero_diff_coverage": 6,
+      "p": 7,
+      "size_A": 3
+    },
+    {
+      "2A_cap_distinct_sum_overlap": 0,
+      "nonzero_diff_coverage": 8,
+      "p": 11,
+      "size_A": 4
+    },
+    {
+      "2A_cap_distinct_sum_overlap": 0,
+      "nonzero_diff_coverage": 8,
+      "p": 13,
+      "size_A": 4
+    },
+    {
+      "2A_cap_distinct_sum_overlap": 0,
+      "nonzero_diff_coverage": 16,
+      "p": 17,
+      "size_A": 5
+    },
+    {
+      "2A_cap_distinct_sum_overlap": 0,
+      "nonzero_diff_coverage": 18,
+      "p": 19,
+      "size_A": 6
+    }
+  ],
+  "verified": true
+}

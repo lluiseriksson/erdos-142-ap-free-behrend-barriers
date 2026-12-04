@@ -1,0 +1,67 @@
+{
+  "boundary_theorem_2N_lt_p_holds": true,
+  "certificate_id": "C04_zmodp_wraparound_threshold_2N",
+  "rows": [
+    {
+      "extremal_safe_embedded": true,
+      "first_wraparound_N": 4,
+      "max_safe_N_2N_lt_p": 2,
+      "p": 5,
+      "wraparound_witness": [
+        1,
+        2,
+        4
+      ]
+    },
+    {
+      "extremal_safe_embedded": true,
+      "first_wraparound_N": 5,
+      "max_safe_N_2N_lt_p": 3,
+      "p": 7,
+      "wraparound_witness": [
+        1,
+        2,
+        4,
+        5
+      ]
+    },
+    {
+      "extremal_safe_embedded": true,
+      "first_wraparound_N": 7,
+      "max_safe_N_2N_lt_p": 5,
+      "p": 11,
+      "wraparound_witness": [
+        1,
+        2,
+        5,
+        7
+      ]
+    },
+    {
+      "extremal_safe_embedded": true,
+      "first_wraparound_N": 8,
+      "max_safe_N_2N_lt_p": 6,
+      "p": 13,
+      "wraparound_witness": [
+        1,
+        2,
+        4,
+        8
+      ]
+    },
+    {
+      "extremal_safe_embedded": true,
+      "first_wraparound_N": 10,
+      "max_safe_N_2N_lt_p": 8,
+      "p": 17,
+      "wraparound_witness": [
+        1,
+        2,
+        4,
+        5,
+        10
+      ]
+    }
+  ],
+  "verified": true
+}

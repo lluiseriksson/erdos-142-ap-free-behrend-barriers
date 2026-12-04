@@ -1,0 +1,56 @@
+{
+  "all_verified_3ap_free": true,
+  "certificate_id": "C03_base3_cantor_ap3_free",
+  "rows": [
+    {
+      "N_3pow_d": 3,
+      "d": 1,
+      "exact_density": "2/3",
+      "size_2pow_d": 2,
+      "verified_3ap_free": true
+    },
+    {
+      "N_3pow_d": 9,
+      "d": 2,
+      "exact_density": "4/9",
+      "size_2pow_d": 4,
+      "verified_3ap_free": true
+    },
+    {
+      "N_3pow_d": 27,
+      "d": 3,
+      "exact_density": "8/27",
+      "size_2pow_d": 8,
+      "verified_3ap_free": true
+    },
+    {
+      "N_3pow_d": 81,
+      "d": 4,
+      "exact_density": "16/81",
+      "size_2pow_d": 16,
+      "verified_3ap_free": true
+    },
+    {
+      "N_3pow_d": 243,
+      "d": 5,
+      "exact_density": "32/243",
+      "size_2pow_d": 32,
+      "verified_3ap_free": true
+    },
+    {
+      "N_3pow_d": 729,
+      "d": 6,
+      "exact_density": "64/729",
+      "size_2pow_d": 64,
+      "verified_3ap_free": true
+    },
+    {
+      "N_3pow_d": 2187,
+      "d": 7,
+      "exact_density": "128/2187",
+      "size_2pow_d": 128,
+      "verified_3ap_free": true
+    }
+  ],
+  "verified": true
+}

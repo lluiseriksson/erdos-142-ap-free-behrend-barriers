@@ -1,0 +1,73 @@
+{
+  "certificate_id": "C07_fourier_parseval_additive_energy",
+  "rows": [
+    {
+      "energy_extremal": 15,
+      "energy_interval": 19,
+      "energy_strictly_below_interval": true,
+      "extremal_set": [
+        0,
+        1,
+        3
+      ],
+      "p": 7,
+      "r3_Zp": 3
+    },
+    {
+      "energy_extremal": 36,
+      "energy_interval": 44,
+      "energy_strictly_below_interval": true,
+      "extremal_set": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "p": 11,
+      "r3_Zp": 4
+    },
+    {
+      "energy_extremal": 36,
+      "energy_interval": 44,
+      "energy_strictly_below_interval": true,
+      "extremal_set": [
+        0,
+        1,
+        3,
+        4
+      ],
+      "p": 13,
+      "r3_Zp": 4
+    },
+    {
+      "energy_extremal": 53,
+      "energy_interval": 85,
+      "energy_strictly_below_interval": true,
+      "extremal_set": [
+        0,
+        1,
+        3,
+        7,
+        8
+      ],
+      "p": 17,
+      "r3_Zp": 5
+    },
+    {
+      "energy_extremal": 90,
+      "energy_interval": 146,
+      "energy_strictly_below_interval": true,
+      "extremal_set": [
+        0,
+        1,
+        3,
+        12,
+        14,
+        15
+      ],
+      "p": 19,
+      "r3_Zp": 6
+    }
+  ],
+  "verified": true
+}

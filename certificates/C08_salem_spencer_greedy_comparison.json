@@ -1,0 +1,26 @@
+{
+  "behrend_best_R_sq": 9,
+  "behrend_d3_M4_le_500_size": 6,
+  "behrend_verified": true,
+  "certificate_id": "C08_salem_spencer_greedy_comparison",
+  "stanley_1_to_500_count": 63,
+  "stanley_first_16": [
+    0,
+    1,
+    3,
+    4,
+    9,
+    10,
+    12,
+    13,
+    27,
+    28,
+    30,
+    31,
+    36,
+    37,
+    39,
+    40
+  ],
+  "verified": true
+}

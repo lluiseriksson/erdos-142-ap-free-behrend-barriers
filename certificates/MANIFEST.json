@@ -1,0 +1,87 @@
+{
+  "all_verified": true,
+  "certificates": [
+    {
+      "file": "C01_exact_rk_extremal_values_3_to_5.json",
+      "sha256": "76e798fb2632a94cb6c1d6cff4c3b63fca34a6dc9e35d41511fddf927e55d87c",
+      "verified": true
+    },
+    {
+      "file": "C02_behrend_sphere_constructions.json",
+      "sha256": "c4b657589082fc6e979c8a45f039270e6e7e80743dccf26900ebb93f4c0bc025",
+      "verified": true
+    },
+    {
+      "file": "C03_base3_cantor_ap3_free.json",
+      "sha256": "231eeb41b55d3f11c73a1fe94e66c4a52f015a775d7d213615c8e388e0fb3b03",
+      "verified": true
+    },
+    {
+      "file": "C04_zmodp_wraparound_threshold_2N.json",
+      "sha256": "7da9b2c48c1fd87b579efa9bf7063695273f3f1e3736e7bd8e7794c862b4d8d5",
+      "verified": true
+    },
+    {
+      "file": "C05_k4_k5_modular_embedding_obstructions.json",
+      "sha256": "a40856e1fd61c7ccca5359990fc78a2621f62172ab44e991258b497933a4c3ca",
+      "verified": true
+    },
+    {
+      "file": "C06_varnavides_supersaturation_exact.json",
+      "sha256": "7e7e9321047d85135804ef33cb8dd67c6ed1b8b29f30dcb9761e46e89819bea7",
+      "verified": true
+    },
+    {
+      "file": "C07_fourier_parseval_additive_energy.json",
+      "sha256": "bc9b8f3dab166af0f95d9e332b6447bdbb71debbed629fdfbe6660c1ce4b06a4",
+      "verified": true
+    },
+    {
+      "file": "C08_salem_spencer_greedy_comparison.json",
+      "sha256": "02c1891a583c60ecc8a11385cb0258d0231eb1c919db84730d896fea17b9782f",
+      "verified": true
+    },
+    {
+      "file": "C09_rankin_higher_k_generalization.json",
+      "sha256": "b20213390fb96747413bb59a359c782747a01754696c646311414fbc9217e031",
+      "verified": true
+    },
+    {
+      "file": "C10_cyclic_zmodp_r3_exact_bounds.json",
+      "sha256": "15e49e3e9553b9bdd57d84e3bd02f74b8e64c492ad6cdfc30d0c3d25c8aebbec",
+      "verified": true
+    },
+    {
+      "file": "C11_sidon_vs_ap3_free_hierarchy.json",
+      "sha256": "d5eaf2e8d95058dab92d721954095f4eeaf6503e6951474aad9bc4d96104a587",
+      "verified": true
+    },
+    {
+      "file": "C12_erdos_turan_subadditivity.json",
+      "sha256": "e24e709032b4175236b582d742491ab7e1d0d78225ddda5b268537ae8a1014a8",
+      "verified": true
+    },
+    {
+      "file": "C13_difference_set_missing_residues.json",
+      "sha256": "06328ebf49680277abdf09a03fa7b90210377f2a78f7ae465118183f23866e01",
+      "verified": true
+    },
+    {
+      "file": "C14_kelley_meka_almost_periodicity_energy.json",
+      "sha256": "17707f55c033667e4f7dfa34944c672da20487f22e3d35d96581c37e4285bc46",
+      "verified": true
+    },
+    {
+      "file": "C15_van_der_waerden_threshold_duality.json",
+      "sha256": "0514a3339fc1cd0328d9da5944f11d37c84de930896ecdc7dd4c7a49ceffd087",
+      "verified": true
+    },
+    {
+      "file": "C16_ast_purity_and_lean_crosswalk.json",
+      "sha256": "078894031b4cff24f883388708543c31811b4766ec9dd2a9e970ba4539b77cf8",
+      "verified": true
+    }
+  ],
+  "project": "erdos-142-ap-free-behrend-barriers",
+  "total_certificates": 16
+}

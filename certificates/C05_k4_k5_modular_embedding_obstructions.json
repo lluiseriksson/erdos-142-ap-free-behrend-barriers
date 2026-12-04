@@ -1,0 +1,15 @@
+{
+  "certificate_id": "C05_k4_k5_modular_embedding_obstructions",
+  "verified": true,
+  "wraparound_when_p_le_2N": {
+    "N": 8,
+    "p": 11,
+    "subset": [
+      1,
+      2,
+      6,
+      7
+    ]
+  },
+  "zero_wraparounds_at_N6_p13": true
+}

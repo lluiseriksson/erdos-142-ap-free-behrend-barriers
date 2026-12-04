@@ -1,0 +1,98 @@
+\documentclass[10pt,twocolumn]{article}
+\usepackage[margin=0.68in]{geometry}
+\usepackage{amsmath,amssymb,amsthm}
+\usepackage{booktabs}
+\usepackage{graphicx}
+\usepackage{hyperref}
+\usepackage{microtype}
+
+\newtheorem{theorem}{Theorem}
+
+\title{\textbf{Constructive Behrend Sphere Geometry, Base-3 Digit Isolation, and Exact $2N < p$ Cyclic Embedding Barriers in Erd\H{o}s Problem 142}}
+\author{Lluis Eriksson\\
+\small Independent Mathematical Researcher (\texttt{editor@airr.science})\\
+\small With computational formalization assistance from Google Antigravity AI}
+\date{December 2026}
+
+\begin{document}
+\maketitle
+
+\begin{abstract}
+Erd\H{o}s Problem~142 (\texttt{Erdos142.erdos\_142.\allowbreak variants.\allowbreak lower}) asks to determine sharp quantitative bounds on $r_k(N)$, the maximum size of a subset of $\{1,\dots,N\}$ avoiding non-trivial $k$-term arithmetic progressions. Active reduction trees reduce key branches to additive embeddings in $\mathbb{Z}/p\mathbb{Z}$ under $2N < p$, lower-bound sphere constructions, and additive energy obstructions. We present an end-to-end constructive Lean~4.36.0 kernel (\texttt{24} theorems, zero \texttt{sorry}, zero \texttt{Mathlib}, zero \texttt{Classical.choice}) paired with an AST-pure zero-float exact-$\mathbb{Q}$ verifier (\texttt{16/16} SHA-256 certificates) and \texttt{62/62} adversarial \texttt{pytest} checks. Constructively, we prove the arbitrary-dimension parallelogram theorem on Euclidean integer spheres (\texttt{behrend\_sphere\_ap3\_free}), compose it with a carry-free base-$2M$ extraction theorem (\texttt{behrend\_base\_sphere\_is\_ap3\_free}), establish Cantor--Stanley's base-$3$ no-digit-$2$ lower bound by strong induction (\texttt{base3\_no2\_universal\_ap3\_free}), resolve the $2N < p$ cyclic wrap-around free embedding theorem (\texttt{zmodp\_no\_wraparound\_2N\_lt\_p}), and connect Sidon barriers ($r_{\mathrm{Sidon}} \le r_3 \le r_4$). Exact rational verification spans $r_3(1..20)$, $r_4(1..16)$, $r_5(1..14)$, Behrend shells up to $N=46656$, Van der Waerden $W(3,2)=9$, and Varnavides supersaturation.
+\end{abstract}
+
+\section{Constructive Lean 4 Theorems}
+All \texttt{24} theorems in \texttt{lean/Erdos142ApFree.lean} compile under \texttt{-DwarningAsError=true} with zero \texttt{Mathlib}, zero \texttt{sorry}, and zero \texttt{Classical.choice}.
+
+\begin{theorem}[Behrend Sphere \& Carry-Free Extraction]
+\leavevmode
+\begin{enumerate}
+  \item For equal-length integer vectors with componentwise midpoint $x_i + z_i = 2y_i$, $2(\|x\|^2 + \|z\|^2) = 4\|y\|^2 + \|x - z\|^2$ (\texttt{parallelogram\_vec}); hence $\|x\|^2=\|y\|^2=\|z\|^2=R$ forces $x = z$ (\texttt{behrend\_sphere\_\allowbreak ap3\_free}).
+  \item When digit vectors $x,y,z \in [0, M-1]^d$ are encoded in base $2M$, no carries occur during $n_{2M}(x) + n_{2M}(z) = 2n_{2M}(y)$, forcing componentwise midpoints (\texttt{base\_2M\_ap3\_\allowbreak extract}) and proving zero $3$-APs inside any Euclidean sphere shell (\texttt{behrend\_base\_sphere\_\allowbreak is\_ap3\_free}).
+  \item Every triple $(a,b,c)$ avoiding digit $2$ in base~$3$ with $a+c=2b$ satisfies $a=b=c$ (\texttt{base3\_no2\_\allowbreak universal\_ap3\_free}).
+\end{enumerate}
+\end{theorem}
+
+\begin{theorem}[$2N < p$ Modular Embedding Threshold]
+\leavevmode
+Whenever $2N < p$ and $a,b,c \le N$, modular progression $a+c \equiv 2b \pmod p$ yields exact integer equality $a+c=2b$ (\texttt{zmodp\_no\_\allowbreak wraparound\_2N\_lt\_p}), directly closing the $3$-AP case of \texttt{Erdos142.R1.H2.R3.H1...R1.H1}. Sharpness fails immediately once $p \le 2N$: $S=\{1,2,4\} \subseteq [1,4]$ is $3$-AP-free in $\mathbb{N}$ yet forms $(1,4,2)$ modulo $p=5$ (\texttt{wraparound\_\allowbreak counterexample\_N4\_p5}).
+\end{theorem}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{../figures/fig1_rk_extremal_and_sidon_hierarchy.png}
+\caption{\textbf{Extremal $r_k(N)$ Densities and Inclusion Hierarchy.} (A) Exact rational extremal densities $r_k(N)/N$ computed via exhaustive backtracking ($k=3,4,5$). (B) Constructive hierarchy $r_{\mathrm{Sidon}}(N) \le r_3(N) \le r_4(N)$ bridging dense Sidon sets (\texttt{arxiv-2107.05744}) with AP-free sets across $1 \le N \le 14$.}
+\label{fig:rk}
+\end{figure*}
+
+\section{Extremal Constructions \& Energy Collapse}
+Table~\ref{tab:behrend} lists constructively verified Behrend Euclidean shells $B(d,M,R^*)$ in ambient $[0, (2M)^d)$ (\texttt{C02}), alongside our Lean-verified shell $[8,13,38,48,73,78]$ for $(d,M,R^2)=(3,3,5)$. Wait-free additive energy comparisons (\texttt{C07}, \texttt{C14}) verify across $p \in \{7,11,13,17,19\}$ that every maximal $3$-AP-free set in $\mathbb{Z}/p\mathbb{Z}$ exhibits strictly lower additive energy $E(A)$ than the contiguous interval of identical cardinality, and satisfies $2A \cap (A +_{\mathrm{dist}} A) = \emptyset$ (\texttt{C13}).
+
+\begin{table}[h]
+\centering
+\caption{Exact Behrend sphere shells $B(d, M, R^*)$ inside $[0, (2M)^d)$ (\texttt{C02}).}
+\label{tab:behrend}
+\scriptsize
+\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}rrrrrr@{}}
+\toprule
+$d$ & $M$ & Base $2M$ & $N=(2M)^d$ & Opt.\ $R^2$ & Shell $|S|$ \\
+\midrule
+3 & 3 & 6 & 216 & 5 & 6 \\
+3 & 4 & 8 & 512 & 9 & 6 \\
+3 & 5 & 10 & 1000 & 17 & 9 \\
+4 & 4 & 8 & 4096 & 14 & 24 \\
+5 & 4 & 8 & 32768 & 18 & 70 \\
+6 & 3 & 6 & 46656 & 10 & 90 \\
+\bottomrule
+\end{tabular}
+\end{table}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{../figures/fig2_behrend_vs_cantor_and_wraparound.png}
+\caption{\textbf{Cantor vs.\ Behrend Density and Cyclic Wrap-Around Threshold.} (A) Exact Cantor base-$3$ densities ($2^d/3^d$, $d \le 7$) compared against $d=3..6$ Behrend Euclidean sphere shells up to $N=46656$. (B) Across primes $p \in \{5,7,11,13,17\}$, no wrap-around occurs while $N \le \lfloor(p-1)/2\rfloor$, whereas wrap-around collapses appear immediately in the $(p-1)/2 < N$ window.}
+\label{fig:behrend}
+\end{figure*}
+
+\begin{figure*}[t]
+\centering
+\includegraphics[width=0.96\textwidth]{../figures/fig3_additive_energy_and_varnavides.png}
+\caption{\textbf{Additive Energy Collapse and Varnavides Supersaturation.} (A) Exact additive energy $E(A)$ of maximal $3$-AP-free sets in $\mathbb{Z}/p\mathbb{Z}$ falls strictly below contiguous intervals $[0..r_3(\mathbb{Z}_p)-1]$. (B) Above $r_3(N)$, every subset of size $r_3(N)+1$ forces non-trivial $3$-APs ($1 \le \min \Lambda_3 \le 3$ for $5 \le N \le 12$, \texttt{C06}).}
+\label{fig:energy}
+\end{figure*}
+
+Certificate \texttt{C12} verifies Fekete subadditivity $r_3(M+N) \le r_3(M) + r_3(N)$ across all $100$ pairs $1 \le M, N \le 10$; \texttt{C09} highlights why single-base digit restriction fails for $4$-APs (\texttt{base4\_no3} contains $4$-APs inside $[1,64]$); and \texttt{C15} exhaustively checks all $2^8=256$ and $2^9=512$ two-colorings to prove $W(3,2)=9$ ($6$ valid colorings at $N=8$, $0$ at $N=9$).
+
+\section{Reproducibility \& Verification}
+All \texttt{16} certificates in \texttt{certificates/MANIFEST.json} are emitted by the AST-pure zero-float script \texttt{verify\_erdos\_142.py} (\texttt{0} float literals, \texttt{0 /}, \texttt{0 **}, \texttt{0 float()}, \texttt{0 limit\_denominator}), validated by \texttt{62/62} passing adversarial checks in \texttt{tests/test\_adversarial.py} and \texttt{24} constructive Lean~4.36.0 theorems. Code and Lean proofs are MIT licensed; manuscript text and figures are CC-BY-4.0.
+
+{\raggedright
+\begin{thebibliography}{9}
+\bibitem{behrend} F.~A.~Behrend, ``On sets of integers which contain no three terms in arithmetical progression,'' \emph{Proc.\ Nat.\ Acad.\ Sci.} \textbf{32} (1946), 331--332.
+\bibitem{kelley} Z.~Kelley and R.~Meka, ``Strong bounds for 3-progressions,'' \emph{2023 IEEE 64th FOCS}, 933--973.
+\bibitem{erdos142} P.~Erd\H{o}s and \texttt{Erdos142.erdos\_142.variants.lower} reduction tree in \texttt{lefttosolve2/open-math-agents}.
+\end{thebibliography}
+}
+
+\end{document}

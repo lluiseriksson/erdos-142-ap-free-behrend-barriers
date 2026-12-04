@@ -1,0 +1,98 @@
+{
+  "all_verified_3ap_free": true,
+  "certificate_id": "C02_behrend_sphere_constructions",
+  "configs_tested": 9,
+  "rows": [
+    {
+      "M": 3,
+      "N_ambient": 216,
+      "base_2M": 6,
+      "best_R_sq": 5,
+      "d": 3,
+      "density": "1/36",
+      "shell_size": 6,
+      "verified_3ap_free": true
+    },
+    {
+      "M": 4,
+      "N_ambient": 512,
+      "base_2M": 8,
+      "best_R_sq": 9,
+      "d": 3,
+      "density": "3/256",
+      "shell_size": 6,
+      "verified_3ap_free": true
+    },
+    {
+      "M": 5,
+      "N_ambient": 1000,
+      "base_2M": 10,
+      "best_R_sq": 17,
+      "d": 3,
+      "density": "9/1000",
+      "shell_size": 9,
+      "verified_3ap_free": true
+    },
+    {
+      "M": 3,
+      "N_ambient": 1296,
+      "base_2M": 6,
+      "best_R_sq": 5,
+      "d": 4,
+      "density": "1/108",
+      "shell_size": 12,
+      "verified_3ap_free": true
+    },
+    {
+      "M": 4,
+      "N_ambient": 4096,
+      "base_2M": 8,
+      "best_R_sq": 14,
+      "d": 4,
+      "density": "3/512",
+      "shell_size": 24,
+      "verified_3ap_free": true
+    },
+    {
+      "M": 5,
+      "N_ambient": 10000,
+      "base_2M": 10,
+      "best_R_sq": 18,
+      "d": 4,
+      "density": "3/1000",
+      "shell_size": 30,
+      "verified_3ap_free": true
+    },
+    {
+      "M": 3,
+      "N_ambient": 7776,
+      "base_2M": 6,
+      "best_R_sq": 6,
+      "d": 5,
+      "density": "5/1296",
+      "shell_size": 30,
+      "verified_3ap_free": true
+    },
+    {
+      "M": 4,
+      "N_ambient": 32768,
+      "base_2M": 8,
+      "best_R_sq": 18,
+      "d": 5,
+      "density": "35/16384",
+      "shell_size": 70,
+      "verified_3ap_free": true
+    },
+    {
+      "M": 3,
+      "N_ambient": 46656,
+      "base_2M": 6,
+      "best_R_sq": 10,
+      "d": 6,
+      "density": "5/2592",
+      "shell_size": 90,
+      "verified_3ap_free": true
+    }
+  ],
+  "verified": true
+}

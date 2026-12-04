@@ -1,0 +1,34 @@
+{
+  "ast_audit": {
+    "ast_clean": true,
+    "div_ops": 0,
+    "file": "verify_erdos_142.py",
+    "float_calls": 0,
+    "float_literals": 0,
+    "limit_denominator_calls": 0,
+    "pow_ops": 0
+  },
+  "certificate_id": "C16_ast_purity_and_lean_crosswalk",
+  "lean_kernel": "lean/Erdos142ApFree.lean",
+  "lean_key_theorems": [
+    "parallelogram_1d",
+    "parallelogram_vec",
+    "behrend_sphere_ap3_free",
+    "base_2M_ap3_extract",
+    "behrend_base_sphere_is_ap3_free",
+    "base3_no2_universal_ap3_free",
+    "zmodp_no_wraparound_2N_lt_p",
+    "zmodp_no_wraparound_k_step",
+    "wraparound_counterexample_N4_p5",
+    "embedding_clean_at_p9_N4",
+    "r3_N14_witness_8",
+    "r3_N20_witness_9",
+    "r4_N9_witness_7",
+    "r4_N13_witness_9",
+    "r5_N12_witness_10",
+    "behrend_d3_M3_R5_ap3_free",
+    "vdw_3_2_partition_N8_valid",
+    "sidon_implies_3ap_free"
+  ],
+  "verified": true
+}
